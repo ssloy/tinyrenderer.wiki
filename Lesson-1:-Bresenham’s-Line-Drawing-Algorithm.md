@@ -1,3 +1,5 @@
+# **I am working on a v2 of the series, check the new text for this lesson here: [https://ssloy.github.io/tinyrenderer/bresenham/](https://ssloy.github.io/tinyrenderer/bresenham/)**
+
 # First attempt
 The goal of the first lesson is to render the wire mesh. To do this, we should learn how to draw line segments. We can simply read what Bresenham’s line algorithm is, but let’s write code ourselves. How does the simplest code that draws a line segment between (x0, y0) and (x1, y1) points look like? Apparently, something like this:
 
