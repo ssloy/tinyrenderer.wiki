@@ -1,4 +1,4 @@
-# **I am working on a v2 of the series, check the new text for this lesson here: [https://ssloy.github.io/tinyrenderer/bresenham/](https://ssloy.github.io/tinyrenderer/rasterization/)**
+# **I am working on a v2 of the series, check the new text for this lesson here: [https://ssloy.github.io/tinyrenderer/rasterization/](https://ssloy.github.io/tinyrenderer/rasterization/)**
 
 
 
