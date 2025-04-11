@@ -1,3 +1,8 @@
+# **I am working on a v2 of the series, check the new text for this lesson here: [https://ssloy.github.io/tinyrenderer/z-buffer/](https://ssloy.github.io/tinyrenderer/z-buffer/)**
+
+
+
+
 # Introduction
 
 Hello, let me introduce you my friend z-buffer of a black guy. He will help us get rid of the visual artifacts of the hidden faces removal we had during the last lesson.
