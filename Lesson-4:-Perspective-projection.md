@@ -1,3 +1,6 @@
+# **I am working on a v2 of the series, check the new text for this lesson here: [https://ssloy.github.io/tinyrenderer/z-buffer/](https://ssloy.github.io/tinyrenderer/camera-naive/)**
+
+
 # The goal
 
 In previous lessons we rendered our model in orthographic projection by simply forgetting the z-coordinate. The goal for today is to learn how to draw in perspective:
