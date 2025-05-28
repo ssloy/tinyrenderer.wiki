@@ -1,3 +1,6 @@
+# **I am working on a v2 of the series, check the new text for this lesson here: [https://ssloy.github.io/tinyrenderer/z-buffer/](https://ssloy.github.io/tinyrenderer/camera/)**
+
+
 # Last necessary bit of geometry
 
 Today we are finishing with the part that i like a lot, but many readers find boring. Once you have mastered today's material, you can move to the next lesson and there we will actually do renders. To brighten you up here is the head we already know rendered using [Gouraud shading](https://en.wikipedia.org/wiki/Gouraud_shading):
