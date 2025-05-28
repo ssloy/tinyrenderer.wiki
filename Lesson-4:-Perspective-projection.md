@@ -1,4 +1,4 @@
-# **I am working on a v2 of the series, check the new text for this lesson here: [https://ssloy.github.io/tinyrenderer/z-buffer/](https://ssloy.github.io/tinyrenderer/camera-naive/)**
+# **I am working on a v2 of the series, check the new text for this lesson here: [https://ssloy.github.io/tinyrenderer/camera-naive/](https://ssloy.github.io/tinyrenderer/camera-naive/)**
 
 
 # The goal
