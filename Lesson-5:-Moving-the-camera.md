@@ -1,4 +1,4 @@
-# **I am working on a v2 of the series, check the new text for this lesson here: [https://ssloy.github.io/tinyrenderer/z-buffer/](https://ssloy.github.io/tinyrenderer/camera/)**
+# **I am working on a v2 of the series, check the new text for this lesson here: [https://ssloy.github.io/tinyrenderer/camera/](https://ssloy.github.io/tinyrenderer/camera/)**
 
 
 # Last necessary bit of geometry
