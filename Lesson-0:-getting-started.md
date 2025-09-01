@@ -1,3 +1,9 @@
+<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;
+
+<h1> This text is obsolete, the second edition of the course is <a href="https://haqr.eu/tinyrenderer/">available here</a>.
+
+<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;
+
 # How OpenGL works: software rendering in 500 lines of code
 
 ***
