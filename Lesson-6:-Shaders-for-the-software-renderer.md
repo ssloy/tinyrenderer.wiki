@@ -1,4 +1,8 @@
-# **I am working on a v2 of the series, check the new text for this lesson here: [https://haqr.eu/tinyrenderer/shading/](https://haqr.eu/tinyrenderer/shading/)**
+<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;
+
+<h1> This text is obsolete, the second edition of the course is <a href="https://haqr.eu/tinyrenderer/">available here</a>.
+
+<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;
 
 
 
