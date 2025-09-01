@@ -1,5 +1,8 @@
-# **I am working on a v2 of the series, check the new text for this lesson here: [https://ssloy.github.io/tinyrenderer/camera/](https://ssloy.github.io/tinyrenderer/camera/)**
+<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;
 
+<h1> This text is obsolete, the second edition of the course is <a href="https://haqr.eu/tinyrenderer/">available here</a>.
+
+<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;
 
 # Last necessary bit of geometry
 
